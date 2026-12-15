@@ -206,7 +206,7 @@ p{line-height:1.15}.cap p,.state p,.ctab p,.divrow p,.txt p,.w1 p,.how p,.w2 .r 
 .w2 .l{background:#1f1e1b;display:flex;flex-direction:column;justify-content:flex-end}
 .w2 .l .band{flex:none;padding:46px 20px;text-align:center;color:#efe8dc;font-size:30px;line-height:1.4;background:#1f1e1b}
 .w2 .l .g{padding:36px 5vw 50px;margin-top:0}
-.w2 .r{background:#2a1f16 url(w-waq-2.jpg) center/cover;position:relative;padding:8vh 5vw 8vh}
+.w2 .r{background:#2a1f16 url(w-waq-b.jpg) center/cover;position:relative;padding:8vh 5vw 8vh}
 .w2 .r:before{content:'';position:absolute;inset:0;background:linear-gradient(rgba(18,12,8,.62),rgba(18,12,8,.78))}
 .w2 .r>*{position:relative;color:#f1e7d6}
 .w2 .r .sc{font-size:54px;margin-bottom:24px;text-align:right}
@@ -249,10 +249,15 @@ p{line-height:1.15}.cap p,.state p,.ctab p,.divrow p,.txt p,.w1 p,.how p,.w2 .r 
 .w2 .l .band{height:130px;flex:none;position:relative;background:#1f1e1b;padding:0}
 .w2 .l .band .bx{position:absolute;left:60%;top:0;bottom:0;width:27%;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Tajawal','Plus Jakarta Sans',sans-serif;font-weight:400;text-transform:none;color:#efe8dc;font-size:17px;line-height:1.3;border:1px solid rgba(239,232,220,.35)}
 .w2 .l .g{flex:1;background:var(--sage);color:#26302a;padding:30px 5vw}
-.w2 .r{background:#1a1510 url(w-waq-2.jpg) center/cover;padding:5vh 5vw}
+.w2 .r{background:#1a1510 url(w-waq-b.jpg) center/cover;padding:5vh 5vw}
 .w2 .r:before{background:linear-gradient(rgba(10,8,5,.35),rgba(10,8,5,.6))}
 .arp{padding:0}.arp p{font-size:13.5px;line-height:1.85}
 .fd{padding:60px 5vw}.how{margin:10px 5vw 50px}
 @media(max-width:860px){.w1{height:auto;max-height:none}.w1 .r{min-height:60vh}.w2 .l .band .bx{left:5vw;right:5vw;width:auto}.w1 .l>div:first-child{grid-template-columns:1fr}.w1 .l>div:first-child p{grid-column:1;grid-row:auto}}
 .w1 .r img{object-position:58% 40%}
 .w2 .l .band .bx{font-size:14px;width:31%;left:58%;padding:0 6px}
+
+.w2 .l .band{height:76px}
+.w2 .l .band .bx{position:static;width:100%;height:100%;border:0;font-size:20px;white-space:nowrap;letter-spacing:.02em;padding:0}
+.w2 .l .g{padding:22px 5vw}
+@media(max-width:860px){.w2 .l .band .bx{white-space:normal}}

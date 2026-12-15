@@ -11,6 +11,10 @@ $$('.dd').forEach(function(d){var k=d.dataset.k,btn=$('button',d);d.querySelecto
 $$('.menu button',d).forEach(function(m){m.onclick=function(){F[k]=m.dataset.v;$$('.menu button',d).forEach(function(x){x.classList.remove('on')});m.classList.add('on');btn.textContent=m.textContent+' ▾';d.classList.remove('open');ap()}})});
 function ap(){$$('#grid .card').forEach(function(c){var ok=(!F.svc||(' '+c.dataset.svc+' ').indexOf(' '+F.svc+' ')>-1)&&(!F.ind||c.dataset.ind===F.ind);c.classList.toggle('hide',!ok)})}
 var cl=$('.clr');if(cl)cl.onclick=function(){F={svc:'',ind:''};$$('.dd').forEach(function(d){$('button',d).textContent=(d.dataset.k==='svc'?'BY SERVICE':'BY INDUSTRY')+' ▾';$$('.menu button',d).forEach(function(x){x.classList.remove('on')})});ap()};
+// lightbox
+(function(){var lb=document.createElement('div');lb.className='lb';lb.innerHTML='<img alt="">';document.body.appendChild(lb);var im=lb.querySelector('img');
+ $$('.gal img,.wk .cov img').forEach(function(x){x.onclick=function(){im.src=x.currentSrc||x.src;lb.classList.add('on')}});
+ lb.onclick=function(){lb.classList.remove('on')};document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')})})();
 // forms
 $$('form.fm').forEach(function(f){
  function go(s){$$('.step',f).forEach(function(x){x.classList.toggle('on',x.dataset.s==s)})}

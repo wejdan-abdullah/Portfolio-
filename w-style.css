@@ -234,3 +234,25 @@ p{line-height:1.15}.cap p,.state p,.ctab p,.divrow p,.txt p,.w1 p,.how p,.w2 .r 
 .sv .a,.sv .b{top:auto;bottom:11%;font-size:17px;line-height:1.1}
 .sv .a{right:auto;left:5vw;text-align:left}.sv .b{left:auto;right:5vw;text-align:right}
 @media(max-width:860px){.sv .a,.sv .b{position:static;margin:0 5vw;text-align:left}}
+/* ===== round 3: WAQ page like onseis ===== */
+.w1{height:calc(100vh - 75px - 130px - 70px);min-height:470px;max-height:760px}
+.w1 .l{padding:5vh 5vw 4vh;display:flex;flex-direction:column;justify-content:space-between}
+.w1 .l>div:first-child{display:grid;grid-template-columns:36% 1fr;gap:2.2vw;align-items:start}
+.w1 .l>div:first-child .sm{grid-column:1;grid-row:1}
+.w1 .l>div:first-child .h{grid-column:1;grid-row:2;font-size:17px;line-height:1.05;margin:2px 0 0}
+.w1 .l>div:first-child p{grid-column:2;grid-row:1/3;font-size:13px;text-align:justify;line-height:1.15;max-width:none}
+.w1 .r{position:relative;overflow:hidden;background:#d9d1c0}
+.w1 .r img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ct{grid-template-columns:repeat(4,max-content);gap:12px 28px}
+.w2{display:grid;grid-template-columns:1fr 1fr;min-height:0}
+.w2 .l{display:flex;flex-direction:column;background:#1f1e1b}
+.w2 .l .band{height:130px;flex:none;position:relative;background:#1f1e1b;padding:0}
+.w2 .l .band .bx{position:absolute;left:60%;top:0;bottom:0;width:27%;display:flex;align-items:center;justify-content:center;text-align:center;font-family:'Tajawal','Plus Jakarta Sans',sans-serif;font-weight:400;text-transform:none;color:#efe8dc;font-size:17px;line-height:1.3;border:1px solid rgba(239,232,220,.35)}
+.w2 .l .g{flex:1;background:var(--sage);color:#26302a;padding:30px 5vw}
+.w2 .r{background:#1a1510 url(w-waq-2.jpg) center/cover;padding:5vh 5vw}
+.w2 .r:before{background:linear-gradient(rgba(10,8,5,.35),rgba(10,8,5,.6))}
+.arp{padding:0}.arp p{font-size:13.5px;line-height:1.85}
+.fd{padding:60px 5vw}.how{margin:10px 5vw 50px}
+@media(max-width:860px){.w1{height:auto;max-height:none}.w1 .r{min-height:60vh}.w2 .l .band .bx{left:5vw;right:5vw;width:auto}.w1 .l>div:first-child{grid-template-columns:1fr}.w1 .l>div:first-child p{grid-column:1;grid-row:auto}}
+.w1 .r img{object-position:58% 40%}
+.w2 .l .band .bx{font-size:14px;width:31%;left:58%;padding:0 6px}

@@ -380,3 +380,6 @@ h1,h2,h3,.h{letter-spacing:-.012em;word-spacing:.2em}
 @media(max-width:860px){.ph{grid-template-columns:1fr}.fl{justify-content:flex-start;flex-wrap:wrap}}
 .txt.nb{border-bottom:0;margin-bottom:0}
 .wk .cov.v img{width:auto;max-width:100%;height:68vh;object-fit:contain}
+/* dec20: cover fills its box (square), cropped */
+.wk .cov{aspect-ratio:1/1;overflow:hidden;background:#e0d8c7}
+.wk .cov img,.wk .cov video,.wk .cov.v img,.wk .cov.v video{width:100%;max-width:none;height:100%;aspect-ratio:auto;object-fit:cover;object-position:50% 55%;display:block}

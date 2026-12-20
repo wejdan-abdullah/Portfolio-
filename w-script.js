@@ -8,9 +8,9 @@ var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isInte
 // filters
 var F={svc:'',ind:''};
 $$('.dd').forEach(function(d){var k=d.dataset.k,btn=$('button',d);d.querySelector('button').onclick=function(){$$('.dd').forEach(function(o){if(o!==d)o.classList.remove('open')});d.classList.toggle('open')};
-$$('.menu button',d).forEach(function(m){m.onclick=function(){F[k]=m.dataset.v;$$('.menu button',d).forEach(function(x){x.classList.remove('on')});m.classList.add('on');btn.textContent=m.textContent+' ▾';d.classList.remove('open');ap()}})});
+$$('.menu button',d).forEach(function(m){m.onclick=function(){F[k]=m.dataset.v;$$('.menu button',d).forEach(function(x){x.classList.remove('on')});m.classList.add('on');btn.textContent=m.textContent;d.classList.remove('open');ap()}})});
 function ap(){$$('#grid .card').forEach(function(c){var ok=(!F.svc||(' '+c.dataset.svc+' ').indexOf(' '+F.svc+' ')>-1)&&(!F.ind||c.dataset.ind===F.ind);c.classList.toggle('hide',!ok)})}
-var cl=$('.clr');if(cl)cl.onclick=function(){F={svc:'',ind:''};$$('.dd').forEach(function(d){$('button',d).textContent=(d.dataset.k==='svc'?'BY SERVICE':'BY INDUSTRY')+' ▾';$$('.menu button',d).forEach(function(x){x.classList.remove('on')})});ap()};
+var cl=$('.clr');if(cl)cl.onclick=function(){F={svc:'',ind:''};$$('.dd').forEach(function(d){$('button',d).textContent=d.dataset.l;$$('.menu button',d).forEach(function(x){x.classList.remove('on')})});ap()};
 // lightbox
 (function(){var lb=document.createElement('div');lb.className='lb';lb.innerHTML='<button class="x" aria-label="close">\u00d7</button><button class="pv" aria-label="previous">\u2039</button><div class="st"></div><button class="nx" aria-label="next">\u203a</button>';document.body.appendChild(lb);
  var st=lb.querySelector('.st'),pv=lb.querySelector('.pv'),nx=lb.querySelector('.nx'),list=[],i=0;

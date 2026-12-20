@@ -362,3 +362,20 @@ h1,h2,h3,.h{letter-spacing:-.012em;word-spacing:.2em}
 .lb .x{top:18px;right:18px}.lb .pv{left:18px;top:50%;margin-top:-24px}.lb .nx{right:18px;top:50%;margin-top:-24px}
 @media(max-width:860px){.gal{grid-template-columns:repeat(2,1fr)}.cw{column-count:2}.tri{grid-template-columns:1fr}.tri div{aspect-ratio:auto;min-height:130px}.dd>button{min-width:140px}}
 .wk .t2 p{text-align:left}
+
+/* dec20: onseis filter pill + inline rows + arabic head left */
+.ph{display:grid;grid-template-columns:minmax(300px,380px) 1fr;gap:4vw;align-items:center;padding:70px 5vw 46px}
+.ph .h{font-size:15.5px;line-height:1.02;margin-top:6px;letter-spacing:-.01em}
+.fl{display:flex;gap:24px;align-items:center;justify-content:flex-end}
+.dd>button{border:1px solid rgba(42,42,40,.16);border-bottom:1px solid rgba(42,42,40,.16);border-radius:999px;padding:12px 44px 12px 22px;font-family:'Sometype Mono',monospace;font-size:12.5px;letter-spacing:0;text-transform:none;min-width:250px;text-align:left;position:relative;background:transparent;color:var(--ink)}
+.dd>button:after{content:'';position:absolute;right:20px;top:50%;width:6px;height:6px;border-right:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);transform:translateY(-70%) rotate(45deg)}
+.dd .menu{top:48px;left:0;right:auto;border-radius:18px;border:1px solid rgba(42,42,40,.16);padding:8px;min-width:250px}
+.dd .menu button{text-transform:none;font-family:'Sometype Mono',monospace;font-size:12.5px;border-radius:10px}
+.clr{font-family:'Sometype Mono',monospace;font-size:12.5px;text-transform:none;text-decoration:none;color:#1a6fe6;background:none;border:0;padding:0;cursor:pointer}
+.clr:hover{text-decoration:underline}
+.wk .rows{display:block}
+.wk .row{display:block;border-top:0;border-bottom:1px solid var(--rule);padding:12px 0;font-size:12px;line-height:1.5}
+.wk .row b{font-family:'Plus Jakarta Sans','Outfit',sans-serif;font-weight:600;margin-right:4px}
+.txt .h.ar{text-align:left}
+@media(max-width:860px){.ph{grid-template-columns:1fr}.fl{justify-content:flex-start;flex-wrap:wrap}}
+.txt.nb{border-bottom:0;margin-bottom:0}

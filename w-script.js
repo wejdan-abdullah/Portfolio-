@@ -49,7 +49,7 @@ function lay(){var W=r.clientWidth;cw=Math.max(110,Math.min(190,W*.15));ch=cw*1.
 r.style.perspective=(R*4.6)+'px';r.style.height=(ch+190)+'px';
 cs.forEach(function(c){c.style.width=cw+'px';c.style.height=ch+'px';c.style.left=(-cw/2)+'px'})}
 function wrap(a){a=a%360;if(a>180)a-=360;if(a<=-180)a+=360;return a}
-function draw(){var vh=window.innerHeight,top=r.getBoundingClientRect().top,p=Math.max(0,Math.min(1,(vh*.52-top)/(vh*.4)));P=p*p*(3-2*p);
+function draw(){var vh=window.innerHeight,top=r.getBoundingClientRect().top,p=Math.max(0,Math.min(1,(vh*.2-top)/(vh*.38)));P=p*p*(3-2*p);
 g.style.transform='rotateX('+(-11*(1-P))+'deg)';
 var step=360/N,best=1e9,bi=0;
 cs.forEach(function(c,i){var a=wrap(i*step+ang),rad=a*Math.PI/180;

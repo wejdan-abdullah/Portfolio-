@@ -404,7 +404,7 @@ h1,h2,h3,.h{letter-spacing:-.012em;word-spacing:.2em}
 .ring{position:relative;overflow:hidden;margin:6px 0 0;touch-action:pan-y;cursor:grab;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
 .ring.dg{cursor:grabbing}
 .ring .rg{position:absolute;left:50%;top:80px;width:0;height:0;transform-style:preserve-3d}
-.ring .rk{position:absolute;display:block;top:0;overflow:hidden;border-radius:6px;background:#ddd5c4;will-change:transform;-webkit-box-reflect:below 5px linear-gradient(to bottom,transparent 58%,rgba(255,255,255,.34))}
+.ring .rk{position:absolute;display:block;top:0;overflow:hidden;border-radius:6px;background:#ddd5c4;will-change:transform;-webkit-box-reflect:below 5px linear-gradient(to bottom,transparent 68%,rgba(255,255,255,.15))}
 .ring .rk img{width:100%;height:100%;object-fit:cover;display:block;-webkit-user-drag:none;user-select:none}
 .ring .rk:after{content:'';position:absolute;inset:0;background:linear-gradient(105deg,rgba(255,255,255,0) 32%,rgba(255,255,255,.6) 50%,rgba(255,255,255,0) 68%);transform:translateX(-130%);opacity:0;pointer-events:none}
 .ring .rk.fr:after{opacity:1;animation:shn 1.3s ease-out forwards}
@@ -413,3 +413,6 @@ h1,h2,h3,.h{letter-spacing:-.012em;word-spacing:.2em}
 .rcap{text-align:center;margin:-22px 0 70px;position:relative;z-index:2;min-height:18px;opacity:0}
 .rcap a{display:inline-flex;gap:8px;font-size:12px;color:#4a4a46}
 .rcap b{color:var(--ink)}
+
+.rpin{position:relative}.rst{position:sticky;top:10vh}
+body{overflow-x:clip}

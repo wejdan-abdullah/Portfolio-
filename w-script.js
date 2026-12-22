@@ -39,3 +39,27 @@ $$('form.fm').forEach(function(f){
   if(f.dataset.key==='YOUR_WEB3FORMS_KEY'){go(3);return}
   fetch('https://api.web3forms.com/submit',{method:'POST',body:d}).then(function(r){return r.json()}).then(function(j){if(j.success)go(3);else er.textContent='SOMETHING WENT WRONG. PLEASE TRY AGAIN.'}).catch(function(){er.textContent='SOMETHING WENT WRONG. PLEASE TRY AGAIN.'})}});
 })();
+
+/* home ring */
+(function(){var r=document.querySelector('.ring');if(!r)return;
+var g=r.querySelector('.rg'),cs=[].slice.call(r.querySelectorAll('.rk')),N=cs.length,cap=document.querySelector('.rcap a');
+var ang=0,drag=false,lx=0,moved=0,hov=false,last=performance.now(),front=-1,cw=200,ch=256,R=300;
+var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+function lay(){var W=r.clientWidth;cw=Math.max(110,Math.min(190,W*.15));ch=cw*1.28;R=cw/2/Math.tan(Math.PI/N)*1.06;
+r.style.perspective=(R*4.6)+'px';r.style.height=(ch+190)+'px';g.style.transform='rotateX(-11deg)';
+cs.forEach(function(c){c.style.width=cw+'px';c.style.height=ch+'px';c.style.left=(-cw/2)+'px'})}
+function draw(){var best=-2,bi=0;
+cs.forEach(function(c,i){var a=i*360/N+ang,z=Math.cos(a*Math.PI/180);
+c.style.transform='rotateY('+a+'deg) translateZ('+R+'px)';
+var o=z>0?1:Math.max(.16,.5+z*.34);c.style.opacity=o.toFixed(2);c.style.pointerEvents=z>.3?'auto':'none';
+if(z>best){best=z;bi=i}});
+if(bi!==front&&cap){front=bi;var c=cs[bi];cap.href=c.href;cap.innerHTML='<b>'+c.getAttribute('data-nm')+'</b><span>\u2022</span><span>'+c.getAttribute('data-yr')+'</span>'}}
+function tick(t){var dt=Math.min(.05,(t-last)/1000);last=t;if(!drag&&!hov&&!calm)ang+=dt*7;draw();requestAnimationFrame(tick)}
+lay();draw();window.addEventListener('resize',function(){lay();draw()});
+r.addEventListener('pointerdown',function(e){drag=true;moved=0;lx=e.clientX;r.classList.add('dg')});
+window.addEventListener('pointermove',function(e){if(!drag)return;var d=e.clientX-lx;lx=e.clientX;moved+=Math.abs(d);ang+=d*.35});
+window.addEventListener('pointerup',function(){drag=false;r.classList.remove('dg')});
+r.addEventListener('click',function(e){if(moved>6){e.preventDefault();e.stopPropagation()}},true);
+r.addEventListener('mouseenter',function(){hov=true});r.addEventListener('mouseleave',function(){hov=false});
+cs.forEach(function(c){c.addEventListener('dragstart',function(e){e.preventDefault()})});
+requestAnimationFrame(tick)})();

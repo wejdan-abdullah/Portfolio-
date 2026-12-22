@@ -397,3 +397,16 @@ h1,h2,h3,.h{letter-spacing:-.012em;word-spacing:.2em}
 .wk .cov.vid:after,.gi.vd:after,.strip.oth figure.vv:after{content:'\25B6  VIDEO';position:absolute;left:10px;bottom:10px;z-index:2;pointer-events:none;background:rgba(239,233,222,.94);color:#2a2a28;font-family:'Sometype Mono',monospace;font-size:10px;line-height:1;letter-spacing:.06em;padding:6px 9px}
 .pc .fi img{width:58%}
 @media(max-width:860px){.gal{grid-template-columns:repeat(12,1fr)}.gi,.gi.st4,.gi.st6{grid-column:span 6}.gi.st12,.gi.wide{grid-column:span 12}}
+
+.sb .pic img.full{aspect-ratio:auto;object-fit:contain;height:auto}
+
+/* home: 3D ring of works */
+.ring{position:relative;overflow:hidden;margin:6px 0 0;touch-action:pan-y;cursor:grab}
+.ring.dg{cursor:grabbing}
+.ring .rg{position:absolute;left:50%;top:80px;width:0;height:0;transform-style:preserve-3d}
+.ring .rk{position:absolute;display:block;top:0;overflow:hidden;border-radius:6px;background:#ddd5c4;backface-visibility:visible}
+.ring .rk img{width:100%;height:100%;object-fit:cover;display:block;-webkit-user-drag:none;user-select:none}
+.ring:after{content:'';position:absolute;left:0;right:0;bottom:0;height:46%;background:linear-gradient(to bottom,rgba(239,233,222,0),var(--bg) 88%);pointer-events:none}
+.rcap{text-align:center;margin:-22px 0 70px;position:relative;z-index:2;min-height:18px}
+.rcap a{display:inline-flex;gap:8px;font-size:12px;color:#4a4a46}
+.rcap b{color:var(--ink)}

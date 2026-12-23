@@ -36,7 +36,7 @@ $$('form.fm').forEach(function(f){
  f.onsubmit=function(e){e.preventDefault();var er=$('.step[data-s="2"] .err',f),pr=$('textarea',f);if(!pr.value.trim()){er.textContent='PLEASE TELL US A LITTLE ABOUT YOUR PROJECT.';return}
   var d=new FormData(f),sv=[];$$('input[name=services]:checked',f).forEach(function(x){sv.push(x.value)});d.delete('services');d.append('services',sv.join(', '));
   d.append('access_key',f.dataset.key);d.append('subject','New project inquiry — WAQ site');d.append('from_name','WAQ website');
-  if(f.dataset.key==='YOUR_WEB3FORMS_KEY'){go(3);return}
+  
   fetch('https://api.web3forms.com/submit',{method:'POST',body:d}).then(function(r){return r.json()}).then(function(j){if(j.success)go(3);else er.textContent='SOMETHING WENT WRONG. PLEASE TRY AGAIN.'}).catch(function(){er.textContent='SOMETHING WENT WRONG. PLEASE TRY AGAIN.'})}});
 })();
 
@@ -73,3 +73,11 @@ r.addEventListener('click',function(e){if(moved>6){e.preventDefault();e.stopProp
 r.addEventListener('mouseenter',function(){hov=true});r.addEventListener('mouseleave',function(){hov=false});
 cs.forEach(function(c){c.addEventListener('dragstart',function(e){e.preventDefault()})});
 requestAnimationFrame(tick)})();
+/* keep keyhole video looping */
+(function(){var v=document.querySelector('.vbox video');if(!v)return;
+function go(){var p=v.play();if(p&&p.catch)p.catch(function(){})}
+v.addEventListener('ended',function(){v.currentTime=0;go()});
+v.addEventListener('pause',function(){if(!document.hidden&&!v.ended)setTimeout(go,150)});
+v.addEventListener('stalled',go);
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&(v.paused||v.ended)){if(v.ended)v.currentTime=0;go()}})},{threshold:.2}).observe(v)}
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&v.paused)go()})})();

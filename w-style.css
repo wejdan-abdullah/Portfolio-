@@ -437,10 +437,10 @@ html.sc{background:#3a332a}
 .sv{padding-bottom:34px}
 /* waq */
 .w2{grid-template-columns:minmax(0,1fr)}
-.w1{grid-template-columns:1.1fr 1fr;min-height:0}.w1 .l{padding:70px 3vw 28px 5vw;min-width:0;gap:28px}.w1 p{max-width:100%;font-size:10.5px;line-height:1.15}
-.w1 .h{font-size:14px}
-.w1 .r{min-height:0;height:auto}
-.ct{grid-template-columns:minmax(0,1fr);gap:10px;margin-top:20px}.ct b{font-size:17px}.ct div{font-size:10px}
+.w1{zoom:.476;width:210vw;grid-template-columns:1fr 1fr;min-height:0;height:620px}
+.w1 .l{padding:70px 40px 50px;min-width:0;gap:30px}.w1 .h{font-size:23px}.w1 p{max-width:100%;font-size:14.5px;line-height:1.15}
+.w1 .r{min-height:0;height:100%}
+.ct{grid-template-columns:repeat(2,auto);justify-content:start;gap:16px 30px;margin-top:30px}.ct b{font-size:24px}.ct div{font-size:13px}
 .w2 .l .band{font-size:24px;padding:36px 16px}
 .w2 .l .t{font-size:34px;padding:30px 16px}
 .w2 .l .g,.w2 .r{padding-left:6vw;padding-right:6vw}

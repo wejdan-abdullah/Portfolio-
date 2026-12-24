@@ -45,7 +45,7 @@ $$('form.fm').forEach(function(f){
 var g=r.querySelector('.rg'),cs=[].slice.call(r.querySelectorAll('.rk')),N=cs.length,capw=document.querySelector('.rcap'),cap=capw&&capw.querySelector('a');
 var pin=r.closest('.rpin'),st=r.closest('.rst'),dist=400,ang=0,drag=false,lx=0,moved=0,hov=false,last=performance.now(),front=-1,cw=190,ch=243,R=300,slot=228,P=0;
 var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
-function lay(){var W=r.clientWidth;cw=Math.max(110,Math.min(190,W*.15));ch=cw*1.28;slot=cw*1.22;R=slot/2/Math.tan(Math.PI/N);
+function lay(){var W=r.clientWidth;cw=W<700?W*.4:Math.max(110,Math.min(190,W*.15));ch=cw*1.28;slot=cw*1.22;R=slot/2/Math.tan(Math.PI/N);
 r.style.perspective=(R*3.4)+'px';r.style.height=(ch+240)+'px';dist=window.__vh?0:window.innerHeight*.9;pin.style.height=(st.offsetHeight+dist)+'px';
 cs.forEach(function(c){c.style.width=cw+'px';c.style.height=ch+'px';c.style.left=(-cw/2)+'px'})}
 function wrap(a){a=a%360;if(a>180)a-=360;if(a<=-180)a+=360;return a}

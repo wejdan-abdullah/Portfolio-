@@ -419,3 +419,19 @@ body{overflow-x:clip}
 .sb .row{padding:14px 0}
 
 html.sc{background:#3a332a}
+
+@media(max-width:699px){
+.about .ab-grid,.about{display:block}
+.al,.ar2,.av{min-width:0;max-width:100%}.al *,.ar2 *,.av *{max-width:100%;white-space:normal}
+.al,.ar2{padding:24px 0;gap:18px}.av .avh{flex-wrap:wrap;gap:10px}.vbox{width:100%}
+.sv .wm{font-size:clamp(90px,30vw,150px)}
+.w1,.w2{grid-template-columns:minmax(0,1fr)}
+.w1 .l{padding:60px 6vw 40px;min-width:0}.w1 p{max-width:100%}
+.ct{grid-template-columns:repeat(2,minmax(0,1fr))}.ct b{font-size:20px}
+.w2 .l .band{font-size:24px;padding:36px 16px}
+.w2 .l .t{font-size:34px;padding:30px 16px}
+.w2 .l .g,.w2 .r{padding-left:6vw;padding-right:6vw}
+.w2 .r .sc{font-size:44px}.w2 .r p{max-width:100%}
+.moreb,.center{text-align:left;padding-left:5vw}
+.ring{margin-top:0}
+}
